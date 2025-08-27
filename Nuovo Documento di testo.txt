@@ -1,0 +1,7 @@
+mi avevi detto: se tu vuoi zero complicazioni e un APK pronto senza installare strumenti, l’unica strada è questa:
+Ti creo un progetto Expo già configurato.
+Lo collego a un account Expo (meteobarbaiana).
+Expo genera l’APK per te online e ti dà un link diretto per scaricarlo.
+In pratica:
+mi sono registrato su expo.dev   e il nome del mio account Expo è meteobarbaiana,
+poi hai scritto: Io preparo il progetto legato a quell’account.                                                                        Poi Expo ti farà trovare l’APK già pronto da scaricare sul tuo pannello, ORA riesci a fare quello che hai scritto e dirmi cosa devo fare io oppure non sei in grado ?
